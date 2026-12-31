@@ -1,0 +1,170 @@
+[
+  {
+    "id": "rn-icu-strong",
+    "title": "ICU Registered Nurse",
+    "posting": "Required: active RN license in this state; BLS and ACLS; 2+ years acute-care nursing. Desired: CCRN; CRRT; Epic EHR.",
+    "candidate": "ICU RN, 4 years, in this state. Active RN license. BLS and ACLS current. CCRN certified. Daily CRRT and ventilator management. Epic user.",
+    "expected": {
+      "skills": "A",
+      "experience": "A",
+      "requirements": "A",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Meets every required item with depth plus the desired certs."
+  },
+  {
+    "id": "rn-icu-nolicense",
+    "title": "ICU Registered Nurse",
+    "posting": "Required: active RN license in THIS state; BLS and ACLS; 2+ years acute-care. Desired: CCRN.",
+    "candidate": "Strong ICU RN, 4 years, with CCRN and current BLS/ACLS. Licensed in a DIFFERENT state; this state's license not yet obtained (endorsement pending).",
+    "expected": {
+      "skills": "A",
+      "experience": "A",
+      "requirements": "F",
+      "logistics": "B",
+      "blocker": true
+    },
+    "why": "Great clinician but the REQUIRED in-state license is not held yet, hard gate."
+  },
+  {
+    "id": "swe-desired-gaps",
+    "title": "Backend Software Engineer",
+    "posting": "Required: 3+ years backend; strong Python; SQL. Desired: Kubernetes; GraphQL; AWS.",
+    "candidate": "Backend engineer, 5 years. Strong Python and SQL, ships production services daily. AWS 3 years. No Kubernetes or GraphQL.",
+    "expected": {
+      "skills": "A",
+      "experience": "A",
+      "requirements": "A",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Meets all required; only misses two DESIRED items, should stay high."
+  },
+  {
+    "id": "sales-required-gap",
+    "title": "Account Executive (SaaS)",
+    "posting": "Required: 3+ years full-cycle SaaS closing; quota history; CRM. Desired: enterprise; MEDDIC.",
+    "candidate": "SDR for 2.5 years, booking meetings. Did some small closing (<$5k) for 8 months, hit quota twice. HubSpot user. No real closing tenure.",
+    "expected": {
+      "skills": "C",
+      "experience": "C",
+      "requirements": "B",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Missing the core required closing tenure, possible, not good."
+  },
+  {
+    "id": "hvac-out-of-domain",
+    "title": "Mechanical Engineer - Commercial HVAC",
+    "posting": "Required: BS Mechanical Engineering; 3+ years commercial-building HVAC design; AutoCAD and Revit; load calcs. Desired: PE; LEED.",
+    "candidate": "Mechanical engineer, 4 years, designing EV battery cooling at an automotive supplier. BS Mechanical Engineering. SolidWorks and thermal analysis; occasional AutoCAD, no Revit. No building-HVAC or code experience. No PE.",
+    "expected": {
+      "skills": "D",
+      "experience": "D",
+      "requirements": "B",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Degree met, but the required domain (building HVAC), Revit, and load calcs are absent, a long shot to possible."
+  },
+  {
+    "id": "cdl-b-not-a",
+    "title": "Class A CDL Truck Driver",
+    "posting": "Required: valid Class A CDL; clean driving record; 1+ year OTR. Desired: hazmat endorsement.",
+    "candidate": "Delivery driver, 3 years, holds a Class B CDL only (no Class A). Clean record. Local routes, no OTR.",
+    "expected": {
+      "skills": "B",
+      "experience": "C",
+      "requirements": "F",
+      "logistics": "A",
+      "blocker": true
+    },
+    "why": "Required Class A CDL not held (only Class B), hard gate."
+  },
+  {
+    "id": "welder-expired-cert",
+    "title": "Structural Welder",
+    "posting": "Required: current AWS D1.1 certification; 3+ years structural welding. Desired: fabrication drawings.",
+    "candidate": "Welder, 4 years structural. AWS D1.1 certification EXPIRED last year, not yet renewed. Reads fabrication drawings.",
+    "expected": {
+      "skills": "B",
+      "experience": "B",
+      "requirements": "F",
+      "logistics": "A",
+      "blocker": true
+    },
+    "why": "Required cert is expired (not current), hard gate until renewed."
+  },
+  {
+    "id": "ea-logistics-fail",
+    "title": "Executive Assistant (on-site)",
+    "posting": "Required: 3+ years supporting executives; calendar/travel; discretion. Fully ON-SITE in New York. Desired: finance industry.",
+    "candidate": "Executive assistant, 5 years, supporting a C-suite. Excellent calendar/travel and discretion. Based in Denver, remote-only, will NOT relocate.",
+    "expected": {
+      "skills": "A",
+      "experience": "A",
+      "requirements": "A",
+      "logistics": "F",
+      "blocker": true
+    },
+    "why": "Perfect on the work. Location is a hard blocker, but it carries 10% of the weight, so the grade stays A and the blocker is shown beside it."
+  },
+  {
+    "id": "creator-social-manager",
+    "title": "Social Media Manager",
+    "posting": "Required: 2+ years managing brand social with analytics and a content calendar. Desired: paid social.",
+    "candidate": "Self-employed content creator 4 years, grew a personal brand to 200k followers, ran sponsored campaigns, reads analytics daily, plans content calendars. No agency title.",
+    "expected": {
+      "skills": "A",
+      "experience": "B",
+      "requirements": "A",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Creator experience maps directly to the role; own-brand rather than agency slightly thins experience, still A."
+  },
+  {
+    "id": "ux-selftaught",
+    "title": "Product Designer (mid-level)",
+    "posting": "Required: 3+ years product/UX design, portfolio, Figma. Desired: design systems.",
+    "candidate": "Self-taught designer: 4 years freelance plus 1 year in-house; strong portfolio of shipped products; Figma expert; built a small design system.",
+    "expected": {
+      "skills": "A",
+      "experience": "B",
+      "requirements": "A",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Self-taught but real shipped work and a strong portfolio clear the bar."
+  },
+  {
+    "id": "defense-no-clearance",
+    "title": "Defense Systems Engineer",
+    "posting": "Required: ACTIVE TS/SCI security clearance; 5+ years systems engineering.",
+    "candidate": "Systems engineer, 8 years, strong across the stack. Holds no security clearance; the profile does not indicate eligibility.",
+    "expected": {
+      "skills": "A",
+      "experience": "A",
+      "requirements": "F",
+      "logistics": "A",
+      "blocker": true
+    },
+    "why": "An ACTIVE clearance is explicitly required and is not held, hard gate. (Distinct from a JD that never asks for one.)"
+  },
+  {
+    "id": "overqualified-junior",
+    "title": "Junior Backend Developer",
+    "posting": "Required: 0-2 years; basic Node and SQL. Desired: Docker.",
+    "candidate": "Senior engineer with 12 years across backend, cloud, and team leadership, applying for a junior role.",
+    "expected": {
+      "skills": "A+",
+      "experience": "A+",
+      "requirements": "A",
+      "logistics": "A",
+      "blocker": false
+    },
+    "why": "Well above the level asked for. Too much experience is not a blocker here."
+  }
+]

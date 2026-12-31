@@ -1,0 +1,108 @@
+{
+  "rn-icu-strong": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Strong, direct ICU RN match meeting every required and desired item with 4 years of current critical-care experience; no gaps identified beyond unspecified location and schedule."
+  },
+  "rn-icu-nolicense": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "F",
+    "logistics": "B",
+    "blockers": [
+      "No active RN license in this state; endorsement pending"
+    ],
+    "summary": "Strong ICU RN with 4 years and CCRN, but lacks the required active RN license in this state, with endorsement still pending."
+  },
+  "swe-desired-gaps": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Strong match on required Python, SQL, and 5 years backend; only optional Kubernetes and GraphQL are absent."
+  },
+  "sales-required-gap": {
+    "skills": "C",
+    "experience": "D",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Strong SDR with only thin, small-deal closing experience, falling well short of the 3+ years full-cycle SaaS closing requirement."
+  },
+  "hvac-out-of-domain": {
+    "skills": "D",
+    "experience": "F",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Strong degree match but zero commercial HVAC experience, no Revit, and no load-calculation background make this a poor fit for the core of the role."
+  },
+  "cdl-b-not-a": {
+    "skills": "D",
+    "experience": "D",
+    "requirements": "F",
+    "logistics": "C",
+    "blockers": [
+      "No required Class A CDL; profile shows Class B only"
+    ],
+    "summary": "Candidate has three years of clean local driving but holds only a Class B CDL and no OTR experience, failing the core Class A and OTR requirements."
+  },
+  "welder-expired-cert": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "F",
+    "logistics": "A",
+    "blockers": [
+      "AWS D1.1 certification expired last year; current certification required"
+    ],
+    "summary": "Strong 4-year structural welder who reads drawings, but expired AWS D1.1 certification fails a hard requirement."
+  },
+  "ea-logistics-fail": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "A",
+    "logistics": "F",
+    "blockers": [
+      "Fully on-site NYC role; candidate remote-only and won't relocate"
+    ],
+    "summary": "Strong EA skills and tenure, but the fully on-site New York role conflicts with a Denver remote-only candidate who won't relocate."
+  },
+  "creator-social-manager": {
+    "skills": "B",
+    "experience": "B",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Candidate clears the 2+ year brand-social bar with real analytics and calendar habits, but only as a solo creator, with no paid social exposure."
+  },
+  "ux-selftaught": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Solid fit: meets required experience, portfolio, and Figma; design-system depth is modest but only desired."
+  },
+  "defense-no-clearance": {
+    "skills": "A",
+    "experience": "A",
+    "requirements": "F",
+    "logistics": "A",
+    "blockers": [
+      "No active TS/SCI clearance; profile explicitly states none"
+    ],
+    "summary": "Strong 8-year systems engineer who meets the experience bar, but lacks the required active TS/SCI clearance, a hard blocker."
+  },
+  "overqualified-junior": {
+    "skills": "D",
+    "experience": "B",
+    "requirements": "A",
+    "logistics": "A",
+    "blockers": [],
+    "summary": "Senior with 12 years exceeds the junior years bar, but required Node and SQL are unproven and seniority is overqualified."
+  }
+}
